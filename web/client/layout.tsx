@@ -65,7 +65,7 @@ export function Layout(handle: Handle<LayoutProps>) {
           <meta charset="utf-8" />
           <meta
             name="viewport"
-            content="width=device-width, initial-scale=1"
+            content="width=device-width, initial-scale=1, interactive-widget=resizes-content"
           />
           <title>{props.title}</title>
           {props.description
